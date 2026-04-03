@@ -1,0 +1,25 @@
+[
+  {
+    "TenantId": "54b708be-a187-41a9-bb08-c8f8d95d5e2f",
+    "SourceSystem": "OpsManager",
+    "TimeGenerated": "2025-02-24T14:25:02.2057707Z",
+    "Source": "Microsoft-Windows-Sysmon",
+    "EventLog": "Microsoft-Windows-Sysmon/Operational",
+    "Computer": "dc1-ps",
+    "EventLevel": 4,
+    "EventLevelName": "Information",
+    "ParameterXml": "<Param>-</Param><Param>2025-02-24 14:25:02.199</Param><Param>{3d7a6f6f-813e-67bc-9a01-000000000301}</Param><Param>4321</Param><Param>C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Param><Param>5.1.18362.1</Param><Param>-</Param><Param>Windows PowerShell</Param><Param>-</Param><Param>-</Param><Param>C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Param><Param>C:\\Windows\\system32\\</Param><Param>NT AUTHORITY\\SYSTEM</Param><Param>{3d7a6f6f-804b-67bc-e703-000000000001}</Param><Param>0x3e7</Param><Param>0</Param><Param>System</Param><Param>MD5=AB1234567890CDEF1234567890ABCDEF,SHA256=DEF1234567890ABCDEF1234567890ABCDE1234567890ABCDE1234567890ABCD,IMPHASH=1234ABCDE1234ABCD1234567890ABCD</Param><Param>{11111111-1111-1111-1111-111111111111}</Param><Param>5678</Param><Param>-</Param><Param>-</Param><Param>-</Param>",
+    "EventData": "<DataItem Type=\"System.XmlData\" time=\"2025-02-24T14:25:02.205770700Z\" sourceHealthServiceId=\"2f2b93be-0db8-40a2-87fb-8c8c5393237f\"><EventData xmlns=\"http://schemas.microsoft.com/win/2004/08/events/event\"><Data Name=\"RuleName\">-</Data><Data Name=\"UtcTime\">2025-02-24 14:25:02.199</Data><Data Name=\"ProcessGuid\">{3d7a6f6f-813e-67bc-9a01-000000000301}</Data><Data Name=\"ProcessId\">4321</Data><Data Name=\"Image\">C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Data><Data Name=\"FileVersion\">5.1.18362.1</Data><Data Name=\"Description\">-</Data><Data Name=\"Product\">Windows PowerShell</Data><Data Name=\"Company\">-</Data><Data Name=\"OriginalFileName\">-</Data><Data Name=\"CommandLine\">C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -enc `somebase64string^%`moreobfuscation`</Data><Data Name=\"CurrentDirectory\">C:\\Windows\\system32\\</Data><Data Name=\"User\">NT AUTHORITY\\SYSTEM</Data><Data Name=\"LogonGuid\">{3d7a6f6f-804b-67bc-e703-000000000001}</Data><Data Name=\"LogonId\">0x3e7</Data><Data Name=\"TerminalSessionId\">0</Data><Data Name=\"IntegrityLevel\">System</Data><Data Name=\"Hashes\">MD5=AB1234567890CDEF1234567890ABCDEF,SHA256=DEF1234567890ABCDEF1234567890ABCDE1234567890ABCDE1234567890ABCD,IMPHASH=1234ABCDE1234ABCD1234567890ABCD</Data><Data Name=\"ParentProcessGuid\">{11111111-1111-1111-1111-111111111111}</Data><Data Name=\"ParentProcessId\">5678</Data><Data Name=\"ParentImage\">-</Data><Data Name=\"ParentCommandLine\">-</Data><Data Name=\"ParentUser\">-</Data></EventData></DataItem>",
+    "EventID": 1,
+    "RenderedDescription": "Process Create: RuleName: - UtcTime: 2025-02-24 14:25:02.199 ProcessGuid: {3d7a6f6f-813e-67bc-9a01-000000000301} ProcessId: 4321 Image: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe FileVersion: 5.1.18362.1 Description: - Product: Windows PowerShell Company: - OriginalFileName: - CommandLine: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -enc `somebase64string^%`moreobfuscation` CurrentDirectory: C:\\Windows\\system32\\ User: NT AUTHORITY\\SYSTEM LogonGuid: {3d7a6f6f-804b-67bc-e703-000000000001} LogonId: 0x3E7 TerminalSessionId: 0 IntegrityLevel: System Hashes: MD5=AB1234567890CDEF1234567890ABCDEF,SHA256=DEF1234567890ABCDEF1234567890ABCDE1234567890ABCDE1234567890ABCD,IMPHASH=1234ABCDE1234ABCD1234567890ABCD ParentProcessGuid: {11111111-1111-1111-1111-111111111111} ParentProcessId: 5678 ParentImage: - ParentCommandLine: - ParentUser: -",
+    "AzureDeploymentID": "",
+    "Role": "",
+    "EventCategory": 1,
+    "UserName": "S-1-5-18",
+    "Message": "",
+    "MG": "00000000-0000-0000-0000-000000000002",
+    "ManagementGroupName": "AOI-54b708be-a187-41a9-bb08-c8f8d95d5e2f",
+    "Type": "Event",
+    "_ResourceId": "/subscriptions/562db19c-f304-45df-8cc6-e93f7daed8cb/resourcegroups/purplecloud-00o69/providers/microsoft.compute/virtualmachines/dc1"
+  }
+]
